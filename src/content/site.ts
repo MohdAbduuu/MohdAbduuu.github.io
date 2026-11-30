@@ -67,7 +67,8 @@ export const profile = {
   shortName: 'M. Abdullah',
   location: 'Lahore, Pakistan',
   role: 'Computer Science Student · Systems, Security & Applied AI',
-  status: 'B.S. CS @ ITU Lahore · Ex-SWE Intern @ Nextbridge · Co-building Nuqs',
+  status:
+    'B.S. CS @ ITU Lahore · Ex-SWE (AI/ML) Intern @ Nextbridge · Co-building Nuqs',
   summary:
     'Building practical security tooling in Go, local-first AI and RAG pipelines, and full-stack web applications with clean architecture and dependable engineering.',
 } as const
@@ -228,7 +229,7 @@ export const otherProjects: OtherProject[] = [
 export const experience: ExperienceItem[] = [
   {
     company: 'Nextbridge',
-    role: 'Software Engineering Intern',
+    role: 'Software Engineering Intern (AI/ML)',
     location: 'Lahore, Pakistan',
     period: 'Jul 2026 – Aug 2026',
     bullets: [
